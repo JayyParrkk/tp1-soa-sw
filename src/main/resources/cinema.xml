@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cinema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="cinema.xsd">
+    <film id="f1">
+        <titre>Le Voyage Imaginaire</titre>
+        <realisateur>Amine Ben Ali</realisateur>
+        <annee>2023</annee>
+        <genres>
+            <genre>Aventure</genre>
+            <genre>Famille</genre>
+        </genres>
+        <acteurs>
+            <acteur>Salma Trabelsi</acteur>
+            <acteur>Karim Jaziri</acteur>
+        </acteurs>
+    </film>
+
+    <film id="f2">
+        <titre>La Nuit des Données</titre>
+        <realisateur>Rim Mohamed</realisateur>
+        <annee>2021</annee>
+        <genres>
+            <genre>Thriller</genre>
+        </genres>
+        <acteurs>
+            <acteur>Hela Hakim</acteur>
+            <acteur>Omar Bensaad</acteur>
+        </acteurs>
+    </film>
+
+    <film id="f3">
+        <titre>Un Matin à Sfax</titre>
+        <realisateur>Corinne Zayani</realisateur>
+        <annee>2024</annee>
+        <genres>
+            <genre>Drame</genre>
+        </genres>
+        <acteurs>
+            <acteur>Ines Kacem</acteur>
+        </acteurs>
+    </film>
+</cinema>
